@@ -16,8 +16,8 @@
         id:"A", tab:"Prog 1", label:"Bas du corps",
         exos:[
           {id:"k1", group:"Jambes", name:"Goblet squat",
-           reps:"4 × 8–10", unit:"reps", charge:["kettlebell"],
-           note:"Kettlebell contre la poitrine, coudes à l'intérieur des genoux en bas.",
+           reps:"4 × 8–10", unit:"reps", charge:["kettlebell","elastique"],
+           note:"Kettlebell contre la poitrine, élastique optionnel des pieds aux épaules.",
            aide:"goblet-squat"},
 
           {id:"k2", group:"Hinge · explosif", name:"Swing à deux mains",
@@ -54,10 +54,10 @@
            note:"Élastique tendu devant toi à deux mains, tu écartes les bras sans hausser les épaules.",
            aide:"tirage-ecarte"},
 
-          {id:"k11", group:"Bras · optionnel", name:"Curl biceps",
+          {id:"k11", group:"Bras · optionnel", name:"Curl biceps à la barre",
            reps:"2 × 12", unit:"reps", charge:["elastique"],
-           note:"Debout sur l'élastique, paumes vers le haut, coudes fixes le long du corps.",
-           aide:"curl-biceps"},
+           note:"Debout sur l'élastique accroché à la barre, coudes fixes le long du corps.",
+           aide:"curl-barre"},
 
           {id:"k9", group:"Portés · anti-flexion", name:"Marche valise",
            reps:"2 séries", unit:"par côté", charge:["kettlebell"], durees:[30,45,60],
@@ -68,10 +68,10 @@
       {
         id:"C", tab:"Prog 3", label:"Pecs + épaules",
         exos:[
-          {id:"k12", group:"Poussée · unilatéral", name:"Floor press",
-           reps:"4 × 8", unit:"par bras", charge:["kettlebell"],
-           note:"Allongé sur le dos, tu pousses la kettlebell vers le plafond, le coude s'arrête au sol.",
-           aide:"floor-press"},
+          {id:"k16", group:"Poussée", name:"Développé couché au sol",
+           reps:"4 × 8–10", unit:"reps", charge:["elastique"],
+           note:"Allongé sur l'élastique, tu pousses la barre vers le plafond, coudes posés au sol en bas.",
+           aide:"developpe-sol-barre"},
 
           {id:"k6", group:"Poussée", name:"Pompes",
            reps:"3 × 8–12", unit:"reps", charge:["elastique"],

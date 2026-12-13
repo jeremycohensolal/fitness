@@ -19,7 +19,8 @@
     installation:[
       "Attrape la kettlebell à deux mains par les côtés de la poignée, comme un gobelet.",
       "Cale-la contre ta poitrine, coudes pointés vers le bas et serrés contre toi.",
-      "Pieds écartés à la largeur des épaules, pointes légèrement tournées vers l'extérieur."
+      "Pieds écartés à la largeur des épaules, pointes légèrement tournées vers l'extérieur.",
+      "Avec élastique (optionnel) : avant de prendre la kettlebell, mets-toi debout au milieu de la boucle, pieds à la même largeur, et passe l'autre bout derrière ta nuque, posé sur le haut des épaules comme une bretelle."
     ],
     mouvement:[
       "Descends en poussant les genoux vers l'extérieur, dans l'axe de tes pieds.",
@@ -29,10 +30,14 @@
     ],
     reglage:[
       "Trop dur : descends moins bas, ou pose les fesses sur une chaise et relève-toi.",
-      "Trop facile : marque 2 secondes d'arrêt en bas, puis descends en 3 secondes."
+      "Trop facile : ajoute l'élastique le plus léger. L'élastique résiste peu en bas et beaucoup en haut : tu restes en sécurité au point le plus dur et tu dois pousser jusqu'au bout.",
+      "Quand tu fais 4 × 10 propres, passe à l'élastique au-dessus, puis cumule-les.",
+      "Sans élastique sous la main : marque 2 secondes d'arrêt en bas, puis descends en 3 secondes."
     ],
     rate:[
       "Tes talons décollent du sol — descends moins bas.",
+      "L'élastique te tire le buste vers l'avant et ton dos s'arrondit : prends un élastique plus léger.",
+      "L'élastique te scie la nuque : décale-le sur le haut des trapèzes, ou glisse une serviette pliée dessous.",
       "Ton dos s'arrondit en bas : c'est le signal d'arrêt de la série.",
       "Tes genoux rentrent vers l'intérieur à la remontée."
     ],
@@ -264,7 +269,64 @@
     pourquoi:"L'élastique garde de la tension en haut du mouvement, là où un poids libre n'en a plus. C'est ce qui rend cet exercice utile malgré son faible rendement."
   };
 
+  A["curl-barre"] = {
+    titre:"Curl biceps à la barre",
+    resume:"Plus dur qu'avec la boucle seule, et c'est normal : prends un élastique plus léger.",
+    installation:[
+      "Accroche un bout de la boucle à chaque extrémité de la barre.",
+      "Debout au milieu de l'élastique, pieds écartés à la largeur des hanches.",
+      "Saisis la barre paumes tournées vers l'avant, mains à la largeur des épaules, bras tendus le long du corps."
+    ],
+    mouvement:[
+      "Monte la barre vers les épaules en pliant seulement les coudes.",
+      "Tes coudes restent collés à tes flancs et ne partent pas vers l'avant.",
+      "Redescends en 2 secondes, bras complètement tendus en bas.",
+      "Repos 45 s entre les deux séries."
+    ],
+    reglage:[
+      "Trop dur : élastique plus léger, ou rapproche les pieds pour réduire la tension.",
+      "Trop facile : écarte davantage les pieds, puis cumule un deuxième élastique.",
+      "Quand tu fais 2 × 12 propres, passe à la tension au-dessus."
+    ],
+    rate:[
+      "Ça tire à l'intérieur de l'avant-bras ou au poignet : la barre droite bloque tes poignets. Arrête et reviens à la boucle tenue à la main.",
+      "Tu balances le buste en arrière pour lancer la barre.",
+      "Tes coudes avancent : ce sont les épaules qui travaillent, plus les biceps."
+    ],
+    pourquoi:"La barre fixe l'écartement des mains : l'élastique est plus tendu dès le départ et tu ne peux plus le détendre sans t'en rendre compte. La charge devient la même d'une séance à l'autre, donc ta progression se lit."
+  };
+
   /* ---------- Kettlebell : poussée ---------- */
+
+  A["developpe-sol-barre"] = {
+    titre:"Développé couché au sol",
+    resume:"Le développé couché sans banc : la barre et les élastiques remplacent la kettlebell, sans charger les avant-bras.",
+    installation:[
+      "Allonge-toi sur le dos, genoux pliés, pieds à plat au sol.",
+      "Passe la boucle sous le haut de ton dos, au niveau des omoplates.",
+      "Accroche un brin de la boucle à chaque extrémité de la barre.",
+      "Saisis la barre un peu plus large que les épaules, poignets droits — la barre repose sur la base de la paume, pas dans les doigts.",
+      "Pars barre au-dessus de la poitrine, coudes posés au sol, à environ 45 degrés du corps."
+    ],
+    mouvement:[
+      "Pousse la barre vers le plafond jusqu'aux bras tendus, au-dessus de ta poitrine.",
+      "Redescends en 2 secondes : c'est en bas que l'élastique aide le moins, la descente lente compense.",
+      "Tes coudes se posent au sol et marquent un temps d'arrêt, puis tu repars sans rebondir.",
+      "Repos 75 s entre les séries."
+    ],
+    reglage:[
+      "Trop dur : élastique plus léger, ou mains plus serrées sur la barre.",
+      "Choisis la combinaison qui te laisse 2 répétitions en réserve en fin de série.",
+      "Quand tu fais 4 × 10 propres, cumule un élastique de plus."
+    ],
+    rate:[
+      "Tes poignets se cassent en arrière : la barre est trop dans les doigts, redescends-la sur la base de la paume.",
+      "Tes coudes partent en croix à 90 degrés : ramène-les à 45 degrés, c'est l'épaule qui trinque sinon.",
+      "Tu cambres le dos pour lancer la barre : plaque tes côtes au sol.",
+      "L'élastique glisse sous ton dos : recentre-le sur les omoplates avant la série suivante."
+    ],
+    pourquoi:"La kettlebell unique ne suffisait plus à charger tes pectoraux, et le poignet cassé sous la cloche faisait mal aux avant-bras. Avec la barre et les élastiques cumulables, la charge peut monter, et le sol continue de borner la descente pour protéger l'épaule."
+  };
 
   A["floor-press"] = {
     titre:"Floor press",
